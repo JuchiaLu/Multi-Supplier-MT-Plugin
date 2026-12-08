@@ -281,10 +281,10 @@
             this.textBoxSummaryPrompt.Location = new System.Drawing.Point(127, 97);
             this.textBoxSummaryPrompt.Multiline = true;
             this.textBoxSummaryPrompt.Name = "textBoxSummaryPrompt";
+            this.textBoxSummaryPrompt.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
             this.textBoxSummaryPrompt.Size = new System.Drawing.Size(372, 96);
             this.textBoxSummaryPrompt.TabIndex = 12;
             this.textBoxSummaryPrompt.WordWrap = false;
-            this.textBoxSummaryPrompt.TextChanged += new System.EventHandler(this.textBoxSummaryPrompt_TextChanged);
             // 
             // labelSummaryPrompt
             // 

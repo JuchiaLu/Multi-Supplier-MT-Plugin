@@ -402,8 +402,6 @@ namespace MultiSupplierMTPlugin.ProvidersCommon.Forms.LLM
                     promptTemplate.BathTranslateSystemPrompt = textBoxSystemPrompt.Text;
                 else
                     promptTemplate.SystemPrompt = textBoxSystemPrompt.Text;
-
-                textBoxSystemPrompt.ScrollBars = textBoxSystemPrompt.Lines.Length > 6 ? ScrollBars.Vertical : ScrollBars.None;
             }
         }
 
@@ -415,8 +413,6 @@ namespace MultiSupplierMTPlugin.ProvidersCommon.Forms.LLM
                     promptTemplate.BathTranslateUserPrompt = textBoxUserPrompt.Text;
                 else
                     promptTemplate.UserPrompt = textBoxUserPrompt.Text;
-
-                textBoxUserPrompt.ScrollBars = textBoxUserPrompt.Lines.Length > 6 ? ScrollBars.Vertical : ScrollBars.None;
             }
         }
 
