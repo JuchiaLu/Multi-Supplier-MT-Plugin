@@ -103,6 +103,7 @@
             this.textBoxUserPrompt.Location = new System.Drawing.Point(142, 139);
             this.textBoxUserPrompt.Multiline = true;
             this.textBoxUserPrompt.Name = "textBoxUserPrompt";
+            this.textBoxUserPrompt.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
             this.textBoxUserPrompt.Size = new System.Drawing.Size(362, 99);
             this.textBoxUserPrompt.TabIndex = 10;
             this.textBoxUserPrompt.WordWrap = false;
@@ -124,6 +125,7 @@
             this.textBoxSystemPrompt.Location = new System.Drawing.Point(142, 24);
             this.textBoxSystemPrompt.Multiline = true;
             this.textBoxSystemPrompt.Name = "textBoxSystemPrompt";
+            this.textBoxSystemPrompt.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
             this.textBoxSystemPrompt.Size = new System.Drawing.Size(362, 99);
             this.textBoxSystemPrompt.TabIndex = 8;
             this.textBoxSystemPrompt.WordWrap = false;
@@ -182,6 +184,7 @@
             this.textBoxBatchTranslateUserPrompt.Location = new System.Drawing.Point(142, 139);
             this.textBoxBatchTranslateUserPrompt.Multiline = true;
             this.textBoxBatchTranslateUserPrompt.Name = "textBoxBatchTranslateUserPrompt";
+            this.textBoxBatchTranslateUserPrompt.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
             this.textBoxBatchTranslateUserPrompt.Size = new System.Drawing.Size(362, 99);
             this.textBoxBatchTranslateUserPrompt.TabIndex = 14;
             this.textBoxBatchTranslateUserPrompt.WordWrap = false;
@@ -203,6 +206,7 @@
             this.textBoxBatchTranslateSystemPrompt.Location = new System.Drawing.Point(142, 24);
             this.textBoxBatchTranslateSystemPrompt.Multiline = true;
             this.textBoxBatchTranslateSystemPrompt.Name = "textBoxBatchTranslateSystemPrompt";
+            this.textBoxBatchTranslateSystemPrompt.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
             this.textBoxBatchTranslateSystemPrompt.Size = new System.Drawing.Size(362, 99);
             this.textBoxBatchTranslateSystemPrompt.TabIndex = 12;
             this.textBoxBatchTranslateSystemPrompt.WordWrap = false;

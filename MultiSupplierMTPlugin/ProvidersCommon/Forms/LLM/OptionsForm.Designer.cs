@@ -129,6 +129,7 @@ namespace MultiSupplierMTPlugin.ProvidersCommon.Forms.LLM
             this.textBoxSystemPrompt.Location = new System.Drawing.Point(148, 291);
             this.textBoxSystemPrompt.Multiline = true;
             this.textBoxSystemPrompt.Name = "textBoxSystemPrompt";
+            this.textBoxSystemPrompt.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
             this.textBoxSystemPrompt.Size = new System.Drawing.Size(380, 99);
             this.textBoxSystemPrompt.TabIndex = 19;
             this.textBoxSystemPrompt.WordWrap = false;
@@ -189,6 +190,7 @@ namespace MultiSupplierMTPlugin.ProvidersCommon.Forms.LLM
             this.textBoxUserPrompt.Location = new System.Drawing.Point(148, 406);
             this.textBoxUserPrompt.Multiline = true;
             this.textBoxUserPrompt.Name = "textBoxUserPrompt";
+            this.textBoxUserPrompt.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
             this.textBoxUserPrompt.Size = new System.Drawing.Size(380, 99);
             this.textBoxUserPrompt.TabIndex = 21;
             this.textBoxUserPrompt.WordWrap = false;

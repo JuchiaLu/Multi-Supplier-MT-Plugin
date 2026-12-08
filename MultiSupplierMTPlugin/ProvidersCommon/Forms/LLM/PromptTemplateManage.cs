@@ -197,7 +197,6 @@ namespace MultiSupplierMTPlugin.ProvidersCommon.Forms.LLM
             if (comboBoxTemplates.SelectedItem is PromptTemplate prompt)
             {
                 prompt.SystemPrompt = textBoxSystemPrompt.Text;
-                textBoxSystemPrompt.ScrollBars = textBoxSystemPrompt.Lines.Length > 6 ? ScrollBars.Vertical : ScrollBars.None;
             }
         }
 
@@ -206,7 +205,6 @@ namespace MultiSupplierMTPlugin.ProvidersCommon.Forms.LLM
             if (comboBoxTemplates.SelectedItem is PromptTemplate prompt)
             {
                 prompt.UserPrompt = textBoxUserPrompt.Text;
-                textBoxUserPrompt.ScrollBars = textBoxUserPrompt.Lines.Length > 6 ? ScrollBars.Vertical : ScrollBars.None;
             }
         }
 
@@ -216,7 +214,6 @@ namespace MultiSupplierMTPlugin.ProvidersCommon.Forms.LLM
             if (comboBoxTemplates.SelectedItem is PromptTemplate prompt)
             {
                 prompt.BathTranslateSystemPrompt = textBoxBatchTranslateSystemPrompt.Text;
-                textBoxBatchTranslateSystemPrompt.ScrollBars = textBoxBatchTranslateSystemPrompt.Lines.Length > 6 ? ScrollBars.Vertical : ScrollBars.None;
             }
         }
 
@@ -225,7 +222,6 @@ namespace MultiSupplierMTPlugin.ProvidersCommon.Forms.LLM
             if (comboBoxTemplates.SelectedItem is PromptTemplate prompt)
             {
                 prompt.BathTranslateUserPrompt = textBoxBatchTranslateUserPrompt.Text;
-                textBoxBatchTranslateUserPrompt.ScrollBars = textBoxBatchTranslateUserPrompt.Lines.Length > 6 ? ScrollBars.Vertical : ScrollBars.None;
             }
         }
 
